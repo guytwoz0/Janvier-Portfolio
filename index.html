@@ -2,16 +2,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The personal portfolio of Janvier Isaac S. Inoc, a Mechatronics student.">
-  <title>JANVIER ISAAC | Mechatronics Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janvier Isaac | Mechatronics Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -20,363 +19,395 @@
 
 <!-- NAVIGATION -->
 <header class="header">
-  <nav class="navbar container">
-    <a href="#home" class="brand">
-      <span class="brand-icon">JI<span>.</span></span>
-      <span>ENGINEERING<br><small>PORTFOLIO / 2026</small></span>
-    </a>
+    <div class="container navbar">
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+        <a href="#home" class="brand">
+            <span class="brand-icon">J<span>.</span></span>
+            <span>
+                JANVIER ISAAC<br>
+                <small>MECHATRONICS PORTFOLIO</small>
+            </span>
+        </a>
 
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home" class="nav-link active">Home</a></li>
-      <li><a href="#about" class="nav-link">About</a></li>
-      <li><a href="#field" class="nav-link">My Field</a></li>
-      <li><a href="#skills" class="nav-link">Skills</a></li>
-      <li><a href="#projects" class="nav-link">Projects</a></li>
-      <li><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <a href="#contact" class="nav-contact">LET'S CONNECT <span>↗</span></a>
-  </nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#field" class="nav-link">Field</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-contact">LET'S CONNECT <span>↗</span></a>
+
+    </div>
 </header>
 
 <main>
 
-  <!-- HERO -->
-  <section class="hero section" id="home">
+<!-- HERO -->
+<section class="hero section" id="home">
     <div class="container hero-layout">
 
-      <div class="hero-copy reveal">
-        <div class="system-label">
-          <span class="pulse"></span>
-          SYSTEM ONLINE / STUDENT PROFILE
-        </div>
+        <div class="hero-content reveal">
 
-        <p class="eyebrow">HELLO, WORLD. I'M</p>
-
-        <h1>
-          JANVIER ISAAC
-          <span class="name-outline">S. INOC</span>
-        </h1>
-
-        <div class="hero-role">
-          <span class="role-line"></span>
-          <p>MECHATRONICS STUDENT <span>//</span> FUTURE ENGINEER</p>
-        </div>
-
-        <p class="hero-description">
-          An ordinary student with an extraordinary curiosity
-          for learning, technology, and discovering how things work.
-          Currently building my knowledge and skills in the world
-          of Mechatronics Engineering.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#about" class="button-primary">
-            EXPLORE MY PROFILE <span>↗</span>
-          </a>
-          <a href="#projects" class="button-secondary">
-            VIEW MY JOURNEY
-          </a>
-        </div>
-
-        <div class="hero-location">
-          <span>⌖</span>
-          CABADIANGAN, COMPOSTELA, CEBU
-        </div>
-      </div>
-
-      <!-- TECHNICAL HERO ARTWORK -->
-      <div class="hero-art reveal">
-        <div class="art-corner corner-tl"></div>
-        <div class="art-corner corner-tr"></div>
-        <div class="art-corner corner-bl"></div>
-        <div class="art-corner corner-br"></div>
-
-        <div class="art-top-label">
-          <span>FIG. 001</span>
-          <span>MECHATRONICS / 01</span>
-        </div>
-
-        <div class="mechanical-art">
-          <div class="ring ring-outer"></div>
-          <div class="ring ring-middle"></div>
-          <div class="ring ring-inner"></div>
-
-          <div class="gear gear-one">✳</div>
-          <div class="gear gear-two">✳</div>
-
-          <div class="core">
-            <span>JI</span>
-            <small>INOC</small>
-          </div>
-
-          <div class="circuit circuit-one"></div>
-          <div class="circuit circuit-two"></div>
-          <div class="circuit circuit-three"></div>
-
-          <span class="art-point point-one"></span>
-          <span class="art-point point-two"></span>
-          <span class="art-point point-three"></span>
-        </div>
-
-        <div class="art-bottom-label">
-          <span>MECHANICAL × ELECTRONIC</span>
-          <span>DESIGNED TO LEARN.</span>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="hero-bottom container">
-      <span>01 — INTRODUCTION</span>
-      <span>SCROLL TO DISCOVER ↓</span>
-      <span>CEBU, PHILIPPINES</span>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section about-section" id="about">
-    <div class="container">
-      <div class="section-heading reveal">
-        <span class="section-number">01 / ABOUT ME</span>
-        <h2>A mind that never<br><span class="accent-text">stops exploring.</span></h2>
-      </div>
-
-      <div class="about-monogram profile-photo">
-        <img src="images/janvier.jpg" alt="Janvier Isaac S. Inoc">
-      </div>
-          <div class="about-side-caption">
-            <span>STUDENT IDENTITY</span>
-            <span>EST. 2026</span>
-          </div>
-        </div>
-
-        <div class="about-text reveal">
-          <span class="small-label">A LITTLE ABOUT MYSELF</span>
-
-          <h3>
-            Hello! I'm <span class="accent-text">Janvier Isaac S. Inoc.</span>
-          </h3>
-
-          <p>
-            I'm an ordinary student who enjoys learning new things
-            and gaining knowledge. I like exploring new ideas,
-            improving my skills, and experiencing new challenges.
-          </p>
-
-          <p>
-            I believe that education is an important part of
-            achieving my dreams. My goal is to become a responsible,
-            hardworking, and successful person through continuous
-            learning and dedication.
-          </p>
-
-          <p>
-            Every lesson, challenge, and experience is another
-            opportunity to grow. I may still be learning, but
-            I'm determined to keep moving forward.
-          </p>
-
-          <div class="about-facts">
-            <div class="fact">
-              <span>FULL NAME</span>
-              <strong>Janvier Isaac S. Inoc</strong>
+            <div class="system-label">
+                <span class="pulse"></span>
+                PORTFOLIO SYSTEM / ONLINE
             </div>
-            <div class="fact">
-              <span>LOCATION</span>
-              <strong>Compostela, Cebu</strong>
+
+            <p class="eyebrow">HELLO, I'M</p>
+
+            <h1>
+                JANVIER
+                <span class="name-outline">ISAAC.</span>
+            </h1>
+
+            <div class="hero-role">
+                <span class="role-line"></span>
+                <p>ASPIRING <span>MECHATRONICS</span> STUDENT</p>
             </div>
-            <div class="fact">
-              <span>EDUCATION</span>
-              <strong>2nd Year College</strong>
+
+            <p class="hero-description">
+                Welcome to my digital portfolio. I am passionate about
+                technology, engineering, creativity, and continuous learning.
+                I enjoy exploring new ideas and developing skills that can
+                help me create meaningful solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="button-primary">
+                    EXPLORE MY WORK <span>↗</span>
+                </a>
+
+                <a href="#about" class="button-secondary">
+                    MORE ABOUT ME <span>↓</span>
+                </a>
             </div>
-            <div class="fact">
-              <span>FIELD</span>
-              <strong>Mechatronics</strong>
+
+            <p class="hero-location">
+                <span>◎</span> PHILIPPINES
+            </p>
+
+        </div>
+
+        <div class="hero-art reveal">
+
+            <span class="art-corner corner-tl"></span>
+            <span class="art-corner corner-tr"></span>
+            <span class="art-corner corner-bl"></span>
+            <span class="art-corner corner-br"></span>
+
+            <div class="art-top-label">
+                <span>ENGINEERING / DESIGN</span>
+                <span>FIG. 001</span>
             </div>
-          </div>
+
+            <div class="mechanical-art">
+                <div class="ring ring-outer"></div>
+                <div class="ring ring-middle"></div>
+                <div class="ring ring-inner"></div>
+
+                <div class="core">
+                    <span>J.</span>
+                    <small>ISAAC</small>
+                </div>
+
+                <div class="gear gear-one">⚙</div>
+                <div class="gear gear-two">⚙</div>
+
+                <div class="circuit circuit-one"></div>
+                <div class="circuit circuit-two"></div>
+                <div class="circuit circuit-three"></div>
+
+                <span class="art-point point-one"></span>
+                <span class="art-point point-two"></span>
+                <span class="art-point point-three"></span>
+            </div>
+
+            <div class="art-bottom-label">
+                <span>INNOVATION THROUGH LEARNING</span>
+                <span>JX-001</span>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span>DESIGNED WITH PURPOSE</span>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-number">01 / ABOUT ME</span>
+            <h2>GET TO KNOW <span class="accent-text">ME.</span></h2>
+            <p class="section-intro">A little introduction about who I am.</p>
         </div>
 
-  </section>
+        <div class="about-layout">
 
-  <!-- FIELD OF STUDY -->
-  <section class="section field-section" id="field">
+            <div class="about-side reveal">
+                <div class="about-monogram profile-photo">
+                    <img src="./janvier.jpg" alt="Janvier Isaac's Profile Picture">
+                </div>
+
+                <div class="about-side-caption">
+                    <span>PERSONAL PROFILE</span>
+                    <span>001</span>
+                </div>
+            </div>
+
+            <div class="about-text reveal">
+                <span class="small-label">01.01 / INTRODUCTION</span>
+
+                <h3>Hello, I'm Janvier Isaac.</h3>
+
+                <p>
+                    I am an aspiring student with an interest in technology,
+                    engineering, and innovation. I believe that learning
+                    is a continuous process and that every experience
+                    provides an opportunity to grow.
+                </p>
+
+                <p>
+                    I want to improve my abilities, explore new technologies,
+                    and develop practical skills that will prepare me for
+                    future opportunities.
+                </p>
+
+                <div class="about-facts">
+                    <div class="fact">
+                        <span>NAME</span>
+                        <strong>Janvier Isaac</strong>
+                    </div>
+
+                    <div class="fact">
+                        <span>INTEREST</span>
+                        <strong>Technology & Engineering</strong>
+                    </div>
+
+                    <div class="fact">
+                        <span>PERSONALITY</span>
+                        <strong>Curious & Determined</strong>
+                    </div>
+
+                    <div class="fact">
+                        <span>GOAL</span>
+                        <strong>Continuous Improvement</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FIELD -->
+<section class="section" id="field">
     <div class="container">
-      <div class="section-heading reveal">
-        <span class="section-number">02 / MY FIELD</span>
-        <h2>Where machines<br>meet <span class="accent-text">intelligence.</span></h2>
-        <p class="section-intro">
-          My academic journey in Mechatronics Engineering.
+
+        <div class="section-heading reveal">
+            <span class="section-number">02 / MY FIELD</span>
+            <h2>INTERESTED IN <span class="accent-text">INNOVATION.</span></h2>
+            <p class="section-intro">
+                Exploring the connection between technology and engineering.
+            </p>
+        </div>
+
+        <div class="field-card reveal">
+
+            <div class="field-card-main">
+                <span class="small-label">FIELD OF INTEREST / 001</span>
+
+                <h3>Mechatronics<br><span class="accent-text">Engineering.</span></h3>
+
+                <p>
+                    Mechatronics combines mechanical engineering,
+                    electronics, computer systems, and control engineering
+                    to create intelligent machines and automated systems.
+                    It inspires me to explore how technology can solve
+                    real-world problems.
+                </p>
+
+                <span class="field-tag">MECHANICS + ELECTRONICS + TECHNOLOGY</span>
+            </div>
+
+            <div class="field-card-details">
+                <div class="field-detail">
+                    <span>01 / MECHANICAL</span>
+                    <strong>Machines & Mechanisms</strong>
+                </div>
+
+                <div class="field-detail">
+                    <span>02 / ELECTRONICS</span>
+                    <strong>Circuits & Components</strong>
+                </div>
+
+                <div class="field-detail">
+                    <span>03 / PROGRAMMING</span>
+                    <strong>Automation & Control</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="discipline-grid">
+
+            <div class="discipline reveal">
+                <span class="discipline-icon">⚙</span>
+                <h4>MECHANICS</h4>
+                <p>Understanding machines, motion, and mechanical systems.</p>
+            </div>
+
+            <div class="discipline reveal">
+                <span class="discipline-icon">⌁</span>
+                <h4>ELECTRONICS</h4>
+                <p>Exploring circuits and electronic components.</p>
+            </div>
+
+            <div class="discipline reveal">
+                <span class="discipline-icon">⌘</span>
+                <h4>PROGRAMMING</h4>
+                <p>Learning how software controls technology.</p>
+            </div>
+
+            <div class="discipline reveal">
+                <span class="discipline-icon">◎</span>
+                <h4>AUTOMATION</h4>
+                <p>Discovering smart systems and automated processes.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills-section" id="skills">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-number">03 / CAPABILITIES</span>
+            <h2>MY <span class="accent-text">SKILLS.</span></h2>
+            <p class="section-intro">
+                Abilities I am developing through learning and experience.
+            </p>
+        </div>
+
+        <div class="skills-grid" id="skillsContainer"></div>
+
+        <p class="edit-note">
+            // SKILLS DATABASE: YOU CAN ADD, EDIT, OR REMOVE SKILLS IN SCRIPT.JS
         </p>
-      </div>
 
-      <div class="field-card reveal">
-        <div class="field-card-main">
-          <span class="small-label">CURRENTLY STUDYING</span>
-          <h3>MECHATRONICS<br>ENGINEERING</h3>
-          <p>
-            Mechatronics brings together mechanical systems,
-            electronics, computing, and control technology.
-            It is a field that encourages creative thinking
-            and practical problem-solving.
-          </p>
-          <div class="field-tag">2ND YEAR STUDENT</div>
-        </div>
-
-        <div class="field-card-details">
-          <div class="field-detail">
-            <span>01 / UNIVERSITY</span>
-            <strong>Cebu Technological University</strong>
-          </div>
-          <div class="field-detail">
-            <span>02 / CAMPUS</span>
-            <strong>Danao Campus</strong>
-          </div>
-          <div class="field-detail">
-            <span>03 / LOCATION</span>
-            <strong>Cebu, Philippines</strong>
-          </div>
-          <div class="field-detail">
-            <span>04 / ACADEMIC LEVEL</span>
-            <strong>Second Year College</strong>
-          </div>
-        </div>
-      </div>
-
-      <div class="discipline-grid reveal">
-        <div class="discipline">
-          <span class="discipline-icon">⌘</span>
-          <h4>MECHANICAL</h4>
-          <p>Understanding machines, motion, and mechanisms.</p>
-        </div>
-        <div class="discipline">
-          <span class="discipline-icon">ϟ</span>
-          <h4>ELECTRONICS</h4>
-          <p>Exploring circuits and electronic components.</p>
-        </div>
-        <div class="discipline">
-          <span class="discipline-icon">⌁</span>
-          <h4>PROGRAMMING</h4>
-          <p>Learning how code can control technology.</p>
-        </div>
-        <div class="discipline">
-          <span class="discipline-icon">◎</span>
-          <h4>AUTOMATION</h4>
-          <p>Discovering systems that perform tasks automatically.</p>
-        </div>
-      </div>
     </div>
-  </section>
+</section>
 
-  <!-- SKILLS -->
-  <section class="section skills-section" id="skills">
+<!-- PROJECTS -->
+<section class="section projects-section" id="projects">
     <div class="container">
-      <div class="section-heading reveal">
-        <span class="section-number">03 / CAPABILITIES</span>
-        <h2>Things I'm<br><span class="accent-text">developing.</span></h2>
-        <p class="section-intro">
-          Skills and areas I want to continue improving.
-        </p>
-      </div>
 
-      <div class="skills-grid" id="skillsContainer"></div>
-
-      <p class="edit-note">
-        NOTE: These are editable starter entries. Update them with
-        your actual skills and experience in script.js.
-      </p>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section projects-section" id="projects">
-    <div class="container">
-      <div class="section-heading reveal">
-        <span class="section-number">04 / MY WORK</span>
-        <h2>Ideas become<br><span class="accent-text">real projects.</span></h2>
-        <p class="section-intro">
-          A space for my school activities, experiments, and future creations.
-        </p>
-      </div>
-
-      <div class="projects-grid" id="projectsContainer"></div>
-
-      <p class="edit-note">
-        Add your actual projects by editing the projects array in script.js.
-      </p>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section class="section education-section" id="education">
-    <div class="container">
-      <div class="section-heading reveal">
-        <span class="section-number">05 / EDUCATION</span>
-        <h2>Learning is a<br><span class="accent-text">continuous journey.</span></h2>
-      </div>
-
-      <div class="education-item reveal">
-        <div class="education-year">CURRENT</div>
-        <div class="education-marker"></div>
-        <div class="education-info">
-          <span>COLLEGE / SECOND YEAR</span>
-          <h3>Cebu Technological University</h3>
-          <p>Mechatronics — Danao Campus</p>
-          <small>Building knowledge, experience, and skills for the future.</small>
+        <div class="section-heading reveal">
+            <span class="section-number">04 / SELECTED WORKS</span>
+            <h2>MY <span class="accent-text">PROJECTS.</span></h2>
+            <p class="section-intro">
+                A collection of activities, projects, and future creations.
+            </p>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- CONTACT -->
-  <section class="section contact-section" id="contact">
-    <div class="container">
-      <div class="contact-box reveal">
-        <span class="section-number">06 / GET IN TOUCH</span>
-        <p class="contact-overline">HAVE A QUESTION OR AN OPPORTUNITY?</p>
-        <h2>Let's create<br>something <span class="accent-text">meaningful.</span></h2>
-        <p class="contact-description">
-          I'm always open to learning, connecting with others,
-          and discovering new opportunities.
+        <div class="projects-grid" id="projectsContainer"></div>
+
+        <p class="edit-note">
+            // PROJECT DATABASE: ADD YOUR PROJECTS IN SCRIPT.JS
         </p>
 
-        <a href="mailto:Inocjanvier18@gmail.com" class="contact-button">
-          SEND ME AN EMAIL <span>↗</span>
-        </a>
-
-        <div class="contact-email">
-          <span>EMAIL ADDRESS</span>
-          <a href="mailto:Inocjanvier18@gmail.com">Inocjanvier18@gmail.com</a>
-        </div>
-      </div>
     </div>
-  </section>
+</section>
+
+<!-- EDUCATION -->
+<section class="section education-section" id="education">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-number">05 / EDUCATIONAL BACKGROUND</span>
+            <h2>MY <span class="accent-text">JOURNEY.</span></h2>
+            <p class="section-intro">
+                The beginning of my learning and educational journey.
+            </p>
+        </div>
+
+        <div class="education-item reveal">
+            <div class="education-year">CURRENT</div>
+            <div class="education-marker"></div>
+
+            <div class="education-info">
+                <span>EDUCATION / 001</span>
+                <h3>Add Your Current School</h3>
+                <p>Write your current educational level or program here.</p>
+                <small>Update this section with your school information.</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="container">
+
+        <div class="contact-box reveal">
+
+            <span class="contact-overline">06 / ESTABLISH CONNECTION</span>
+
+            <h2>LET'S BUILD<br><span class="accent-text">SOMETHING.</span></h2>
+
+            <p class="contact-description">
+                Thank you for visiting my portfolio. I am always open
+                to learning, sharing ideas, and connecting with others.
+            </p>
+
+            <a href="mailto:YOUR_EMAIL@gmail.com" class="contact-button">
+                SEND ME AN EMAIL <span>↗</span>
+            </a>
+
+            <div class="contact-email">
+                <span>EMAIL ADDRESS</span>
+                <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a>
+            </div>
+
+        </div>
+    </div>
+</section>
 
 </main>
 
 <!-- FOOTER -->
 <footer class="footer">
-  <div class="container footer-content">
-    <a href="#home" class="brand">
-      <span class="brand-icon">JI<span>.</span></span>
-      <span>JANVIER ISAAC<br><small>PERSONAL PORTFOLIO</small></span>
-    </a>
+    <div class="container">
 
-    <p>BUILT WITH CURIOSITY. POWERED BY DETERMINATION.</p>
+        <div class="footer-content">
+            <p>JANVIER ISAAC / PERSONAL PORTFOLIO</p>
+            <a href="#home" class="back-top">BACK TO TOP ↑</a>
+        </div>
 
-    <a href="#home" class="back-top">BACK TO TOP ↑</a>
-  </div>
-  <div class="footer-bottom">
-    © <span id="currentYear"></span> JANVIER ISAAC S. INOC. ALL RIGHTS RESERVED.
-  </div>
+        <div class="footer-bottom">
+            © <span id="currentYear"></span> JANVIER ISAAC. ALL RIGHTS RESERVED.
+        </div>
+
+    </div>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
